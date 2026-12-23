@@ -13,7 +13,19 @@ Made for [Revolution Macro](https://revolutionmacro.com) in Bee Swarm Simulator.
 
 - Windows 11 Pro. This is the only edition it has been tested on.
 - A Windows account with a password. A PIN alone is not enough.
-- Roblox and your macro, already installed and set up.
+- Roblox and your macro, installed and [tested on your main desktop](#before-you-start).
+
+## Before you start
+
+Get your macro working on your **main desktop** first. Second Desktop only opens the macro and presses
+F1, so it cannot fix a macro that is not set up.
+
+1. Sign in to Roblox and open the game once.
+2. Open your macro and finish its setup and settings.
+3. Press F1 and let it run for a few minutes. Check that it joins the game and does what you expect.
+4. Stop the macro, then close it and Roblox.
+
+Your Roblox sign-in and macro settings carry over, because both desktops use the same Windows account.
 
 ## How to use it
 
@@ -23,6 +35,7 @@ Made for [Revolution Macro](https://revolutionmacro.com) in Bee Swarm Simulator.
 4. Press **Start**. The app opens the second desktop, opens your macro and presses F1 to start it.
 
 Then go back to your main desktop and carry on. You can cover the window with other windows.
+The second desktop is silent, so game sounds will not disturb you.
 
 Click **Shut down** when you are done. This closes everything in the second desktop, and it asks first.
 

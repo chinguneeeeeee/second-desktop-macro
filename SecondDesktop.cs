@@ -185,6 +185,7 @@ class MainForm : Form
         client.DesktopHeight = 1080;
         client.ColorDepth = 32;
         client.AdvancedSettings9.SmartSizing = true;
+        client.AdvancedSettings9.AudioRedirectionMode = 2; // no sound from the second desktop
         client.AdvancedSettings9.EnableCredSspSupport = true; // child sessions refuse to connect without it
 
         object yes = true;
