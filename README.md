@@ -5,6 +5,9 @@ Run a Roblox macro on its own Windows desktop while you keep using your PC.
 Macros take over the mouse and keyboard. Second Desktop opens another desktop in a window, with a
 mouse and keyboard of its own, and starts your macro there. Your main desktop stays yours.
 
+# Notice
+For now, you cannot use 2nd or 3rd account. The main purpose for this project is to not macro run on your main desktop.
+
 ![The start screen: choose your macro and press Start](docs/screenshot.png)
 
 Made for [Revolution Macro](https://revolutionmacro.com) in Bee Swarm Simulator.
